@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Os Artigos em Francês</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0A192F;
+            color: #E2E8F0;
+            line-height: 1.6;
+        }
+        .gradient-text-title {
+            background: linear-gradient(90deg, #FF3300, #FFFFCC, #00CCCC, #FF00FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .gradient-text-1 {
+            background: linear-gradient(90deg, #FFFFCC, #00CCCC);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .lesson-card {
+            background-color: #112240;
+            border-radius: 1rem;
+            padding: 2.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1-px rgba(0, 0, 0, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .quiz-option {
+            background-color: #4A5568;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            cursor: pointer;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+        .quiz-option:hover {
+            transform: translateY(-2px);
+            background-color: #718096;
+        }
+        .quiz-option.correct {
+            background-color: #10B981;
+        }
+        .quiz-option.incorrect {
+            background-color: #EF4444;
+        }
+        .quiz-option.disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        .btn-next, .btn-primary {
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            background-color: #FF00FF;
+            color: white;
+        }
+        .pronunciation {
+            color: #FFFFCC;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 1rem;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 1.5rem;
+            text-align: left;
+        }
+        thead th {
+            background-color: #2D3748;
+            color: #E2E8F0;
+            font-weight: 700;
+        }
+        tbody tr:nth-child(odd) {
+            background-color: #1A202C;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #112240;
+        }
+        tbody tr:hover {
+            background-color: #2d3748;
+            transition: background-color 0.3s ease;
+        }
+        .table-of-contents {
+            border-radius: 1rem;
+            background-color: #112240;
+            padding: 1.5rem;
+        }
+        .table-of-contents a {
+            color: #00CCCC;
+            transition: color 0.2s ease;
+        }
+        .table-of-contents a:hover {
+            color: #4ecdc4;
+        }
+    </style>
+</head>
+<body class="p-6">
+    <div class="max-w-4xl mx-auto space-y-12">
+        <header class="text-center mb-10">
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight">
+                <span class="gradient-text-title">Os Artigos em Francês</span>
+            </h1>
+            <p class="mt-4 text-lg text-slate-400">
+                Guia completo sobre artigos definidos, indefinidos e partitivos.
+            </p>
+        </header>
+
+        <!-- Table of Contents -->
+        <nav class="table-of-contents">
+            <h2 class="text-2xl font-bold mb-4">Sumário</h2>
+            <ul class="list-disc list-inside space-y-2">
+                <li><a href="#o-que-sao-artigos">O que são os Artigos?</a></li>
+                <li><a href="#tipos-de-artigos">Tipos de Artigos em Francês</a></li>
+                <li><a href="#tabela-comparativa">Tabela Comparativa</a></li>
+                <li><a href="#exemplos-partitivos">Exemplos Partitivos</a></li>
+                <li><a href="#infografico-mapa-mental">Infográfico e Mapa Mental</a></li>
+                <li><a href="#quiz">Teste seu Conhecimento!</a></li>
+            </ul>
+        </nav>
+
+        <section id="o-que-sao-artigos" class="lesson-card space-y-6">
+            <h2 class="text-3xl font-bold"><span class="gradient-text-1">1. O que são os Artigos?</span></h2>
+            <p class="text-slate-300">
+                Em francês, o artigo é uma pequena palavra que acompanha o substantivo e concorda em gênero e número. Diferente do português, o francês possui três tipos de artigos principais.
+            </p>
+            <ul class="list-disc list-inside pl-4 mt-2 text-slate-400 italic">
+                <li><strong>Artigos Definidos:</strong> Para falar de algo específico.</li>
+                <li><strong>Artigos Indefinidos:</strong> Para falar de algo genérico ou não especificado.</li>
+                <li><strong>Artigos Partitivos:</strong> Para indicar uma parte de algo, uma quantidade não contável.</li>
+            </ul>
+        </section>
+
+        <section id="tipos-de-artigos" class="lesson-card space-y-6">
+            <h2 class="text-3xl font-bold"><span class="gradient-text-1">2. Tipos de Artigos em Francês</span></h2>
+            <p class="text-slate-300">
+                Aprenda a usar e pronunciar cada tipo de artigo com a tabela abaixo.
+            </p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tipo</th>
+                            <th>Artigo</th>
+                            <th>Pronúncia</th>
+                            <th>Explicação</th>
+                            <th>Exemplo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="4" class="align-top font-bold">Definido</td>
+                            <td>Le</td>
+                            <td>(lê)</td>
+                            <td>Para substantivos masculinos singulares.</td>
+                            <td><strong>le</strong> livre <span class="pronunciation">(lê lívrâ)</span></td>
+                        </tr>
+                        <tr>
+                            <td>La</td>
+                            <td>(lá)</td>
+                            <td>Para substantivos femininos singulares.</td>
+                            <td><strong>la</strong> table <span class="pronunciation">(lá táblâ)</span></td>
+                        </tr>
+                        <tr>
+                            <td>L'</td>
+                            <td>(lê)</td>
+                            <td>Para substantivos singulares (masculino ou feminino) que começam com vogal ou 'h' mudo.</td>
+                            <td><strong>l'</strong>école <span class="pronunciation">(lêcól)</span>, <strong>l'</strong>homme <span class="pronunciation">(lôm)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Les</td>
+                            <td>(lê)</td>
+                            <td>Para substantivos plurais (masculino ou feminino).</td>
+                            <td><strong>les</strong> livres <span class="pronunciation">(lê lívrâ)</span></td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3" class="align-top font-bold">Indefinido</td>
+                            <td>Un</td>
+                            <td>(ã)</td>
+                            <td>Para substantivos masculinos singulares, como 'um' em português.</td>
+                            <td><strong>un</strong> stylo <span class="pronunciation">(ã stilô)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Une</td>
+                            <td>(iun)</td>
+                            <td>Para substantivos femininos singulares, como 'uma' em português.</td>
+                            <td><strong>une</strong> voiture <span class="pronunciation">(iun vatuár)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Des</td>
+                            <td>(dê)</td>
+                            <td>Para substantivos plurais (masculino ou feminino), como 'uns' ou 'umas' em português.</td>
+                            <td><strong>des</strong> stylos <span class="pronunciation">(dê stilô)</span></td>
+                        </tr>
+                        <tr>
+                            <td rowspan="4" class="align-top font-bold">Partitivo</td>
+                            <td>Du</td>
+                            <td>(du)</td>
+                            <td>Para substantivos masculinos singulares, não contáveis.</td>
+                            <td>Je bois <strong>du</strong> café <span class="pronunciation">(jê buá du cafê)</span></td>
+                        </tr>
+                        <tr>
+                            <td>De la</td>
+                            <td>(dâ lá)</td>
+                            <td>Para substantivos femininos singulares, não contáveis.</td>
+                            <td>Il mange <strong>de la</strong> viande <span class="pronunciation">(íl mãj dâ lá viând)</span></td>
+                        </tr>
+                        <tr>
+                            <td>De l'</td>
+                            <td>(dê lê)</td>
+                            <td>Para substantivos singulares que iniciam com vogal ou 'h' mudo, não contáveis.</td>
+                            <td>J'ai <strong>de l'</strong>argent <span class="pronunciation">(jê dê lajã)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Des</td>
+                            <td>(dê)</td>
+                            <td>Para substantivos plurais, não contáveis.</td>
+                            <td>Nous achetons <strong>des</strong> fruits <span class="pronunciation">(nu zachêtõ dê fruí)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- New Comparative Table Section -->
+        <section id="tabela-comparativa" class="lesson-card space-y-6">
+            <h2 class="text-3xl font-bold"><span class="gradient-text-1">3. Tabela Comparativa de Artigos</span></h2>
+            <p class="text-slate-300">
+                Compare os artigos franceses e seus equivalentes em português para memorizar suas funções.
+            </p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Artigo Francês</th>
+                            <th>Tipo</th>
+                            <th>Equivalente em Português</th>
+                            <th>Exemplo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Artigos Definidos -->
+                        <tr>
+                            <td>le</td>
+                            <td>Definido (Masc. Sing.)</td>
+                            <td>o</td>
+                            <td>le garçon (o menino)</td>
+                        </tr>
+                        <tr>
+                            <td>la</td>
+                            <td>Definido (Fem. Sing.)</td>
+                            <td>a</td>
+                            <td>la fille (a menina)</td>
+                        </tr>
+                        <tr>
+                            <td>l'</td>
+                            <td>Definido (Vogal/H)</td>
+                            <td>o, a</td>
+                            <td>l'école (a escola)</td>
+                        </tr>
+                        <tr>
+                            <td>les</td>
+                            <td>Definido (Plural)</td>
+                            <td>os, as</td>
+                            <td>les garçons (os meninos)</td>
+                        </tr>
+                        <!-- Artigos Indefinidos -->
+                        <tr>
+                            <td>un</td>
+                            <td>Indefinido (Masc. Sing.)</td>
+                            <td>um</td>
+                            <td>un livre (um livro)</td>
+                        </tr>
+                        <tr>
+                            <td>une</td>
+                            <td>Indefinido (Fem. Sing.)</td>
+                            <td>uma</td>
+                            <td>une voiture (uma carro)</td>
+                        </tr>
+                        <tr>
+                            <td>des</td>
+                            <td>Indefinido (Plural)</td>
+                            <td>uns, umas</td>
+                            <td>des livres (uns livros)</td>
+                        </tr>
+                        <!-- Artigos Partitivos -->
+                        <tr>
+                            <td>du</td>
+                            <td>Partitivo (Masc. Sing.)</td>
+                            <td>do, de o</td>
+                            <td>du pain (um pouco de pão)</td>
+                        </tr>
+                        <tr>
+                            <td>de la</td>
+                            <td>Partitivo (Fem. Sing.)</td>
+                            <td>da, de a</td>
+                            <td>de la confiture (um pouco de geleia)</td>
+                        </tr>
+                        <tr>
+                            <td>de l'</td>
+                            <td>Partitivo (Vogal/H)</td>
+                            <td>do, da</td>
+                            <td>de l'eau (um pouco de água)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- New Partitive Examples Section -->
+        <section id="exemplos-partitivos" class="lesson-card space-y-6">
+            <h2 class="text-3xl font-bold"><span class="gradient-text-1">4. Exemplos de Artigos Partitivos</span></h2>
+
+            <div class="space-y-4">
+                <h3 class="text-2xl font-bold text-cyan-300">Artigo 'du' (masculino singular)</h3>
+                <ul class="list-disc list-inside space-y-2 text-slate-400">
+                    <li>Je bois <strong>du</strong> thé. (Eu bebo chá.)</li>
+                    <li>Il mange <strong>du</strong> pain. (Ele come pão.)</li>
+                    <li>Nous achetons <strong>du</strong> fromage. (Nós compramos queijo.)</li>
+                    <li>Elle veut <strong>du</strong> sucre. (Ela quer açúcar.)</li>
+                    <li>Vous avez <strong>du</strong> courage. (Vocês têm coragem.)</li>
+                    <li>Il fait <strong>du</strong> sport. (Ele pratica esporte.)</li>
+                    <li>J'ai <strong>du</strong> temps. (Eu tenho tempo.)</li>
+                    <li>Elle a <strong>du</strong> talent. (Ela tem talento.)</li>
+                    <li>On a besoin <strong>du</strong> lait. (Nós precisamos de leite.)</li>
+                    <li>Je prends <strong>du</strong> sel. (Eu pego sal.)</li>
+                </ul>
+            </div>
+
+            <div class="space-y-4">
+                <h3 class="text-2xl font-bold text-cyan-300">Artigo 'de la' (feminino singular)</h3>
+                <ul class="list-disc list-inside space-y-2 text-slate-400">
+                    <li>Je bois <strong>de la</strong> limonade. (Eu bebo limonada.)</li>
+                    <li>Il mange <strong>de la</strong> viande. (Ele come carne.)</li>
+                    <li>Elle achète <strong>de la</strong> farine. (Ela compra farinha.)</li>
+                    <li>Nous temos <strong>de la</strong> chance. (Nós temos sorte.)</li>
+                    <li>Il y a <strong>de la</strong> salade. (Há salada.)</li>
+                    <li>Je prends <strong>de la</strong> confiture. (Eu pego geleia.)</li>
+                    <li>Vous avez <strong>de la</strong> patience. (Vocês têm paciência.)</li>
+                    <li>On a besoin <strong>de la</strong> force. (Nós precisamos de força.)</li>
+                    <li>Il met <strong>de la</strong> crème. (Ele coloca creme.)</li>
+                    <li>Elle veut <strong>de la</strong> musique. (Ela quer música.)</li>
+                </ul>
+            </div>
+
+            <div class="space-y-4">
+                <h3 class="text-2xl font-bold text-cyan-300">Artigo 'de l'' (singular, antes de vogal/h mudo)</h3>
+                <ul class="list-disc list-inside space-y-2 text-slate-400">
+                    <li>Il boit <strong>de l'</strong>eau. (Ele bebe água.)</li>
+                    <li>Elle a <strong>de l'</strong>argent. (Ela tem dinheiro.)</li>
+                    <li>J'ai <strong>de l'</strong>energia. (Eu tenho energia.)</li>
+                    <li>Nous mangeons <strong>de l'</strong>ananas. (Nós comemos abacaxi.)</li>
+                    <li>Il y a <strong>de l'</strong>huile dans la salade. (Há azeite na salada.)</li>
+                    <li>On a <strong>de l'</strong>aide. (Nós temos ajuda.)</li>
+                    <li>Tu as <strong>de l'</strong>espoir. (Tu tens esperança.)</li>
+                    <li>Il me faut <strong>de l'</strong>air. (Eu preciso de ar.)</li>
+                    <li>Elle achète <strong>de l'</strong>essence. (Ela compra gasolina.)</li>
+                    <li>Je prends <strong>de l'</strong>inspiration. (Eu pego inspiração.)</li>
+                </ul>
+            </div>
+
+            <div class="space-y-4">
+                <h3 class="text-2xl font-bold text-cyan-300">Artigo 'des' (plural)</h3>
+                <ul class="list-disc list-inside space-y-2 text-slate-400">
+                    <li>Je mange <strong>des</strong> légumes. (Eu como legumes.)</li>
+                    <li>Tu as <strong>des</strong> amis. (Você tem amigos.)</li>
+                    <li>Il achète <strong>des</strong> fruits. (Ele compra frutas.)</li>
+                    <li>Nous lison <strong>des</strong> livres. (Nós lemos livros.)</li>
+                    <li>Elle a <strong>des</strong> ideias. (Ela tem ideias.)</li>
+                    <li>J'ai <strong>des</strong> questions. (Eu tenho perguntas.)</li>
+                    <li>Vous buvez <strong>des</strong> cafés. (Vocês bebem cafés.)</li>
+                    <li>Elles font <strong>des</strong> gâteaux. (Elas fazem bolos.)</li>
+                    <li>Ils cherchent <strong>des</strong> solutions. (Eles procuram soluções.)</li>
+                    <li>On a <strong>des</strong> problemas. (Nós temos problemas.)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- New Infographics/Mind Map Section -->
+        <section id="infografico-mapa-mental" class="lesson-card space-y-6">
+            <h2 class="text-3xl font-bold"><span class="gradient-text-1">5. Infográfico e Mapa Mental</span></h2>
+            <p class="text-slate-300">
+                Visualize as regras dos artigos para entender melhor quando usar cada um.
+            </p>
+            <div class="flex flex-col items-center space-y-12">
+                <!-- Infográfico SVG -->
+                <h3 class="text-xl font-semibold mb-2 text-center text-cyan-300">Infográfico de Artigos</h3>
+                <svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+                    <style>
+                        .bg-card { fill: #112240; }
+                        .text-light { fill: #E2E8F0; font-family: 'Inter', sans-serif; }
+                        .text-bold { font-weight: bold; }
+                        .text-title { font-size: 20px; }
+                        .text-subtitle { font-size: 16px; }
+                        .text-example { font-size: 14px; }
+                        .main-circle { fill: #00CCCC; }
+                        .def-color { fill: #FF00FF; }
+                        .indef-color { fill: #FFFFCC; }
+                        .part-color { fill: #FF3300; }
+                        .arrow { stroke: #E2E8F0; stroke-width: 2; marker-end: url(#arrowhead); }
+                        .box { fill: #1A202C; rx: 8; ry: 8; }
+                        .icon { fill: #E2E8F0; }
+                    </style>
+                    <defs>
+                        <marker id="arrowhead" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                            <path d="M 0 0 L 10 5 L 0 10 z" fill="#E2E8F0" />
+                        </marker>
+                    </defs>
+
+                    <!-- Main title -->
+                    <rect x="0" y="0" width="600" height="400" class="bg-card" />
+                    <text x="300" y="30" text-anchor="middle" class="text-light text-title text-bold">Artigos em Francês</text>
+
+                    <!-- Definidos -->
+                    <g transform="translate(50, 80)">
+                        <rect x="0" y="0" width="150" height="250" class="box def-color" fill-opacity="0.1" />
+                        <rect x="0" y="0" width="150" height="30" class="def-color" rx="8" ry="8" />
+                        <text x="75" y="20" text-anchor="middle" class="text-light text-subtitle text-bold">DEFINIDOS</text>
+                        <text x="75" y="50" text-anchor="middle" class="text-light text-example">Específico</text>
+                        <text x="10" y="80" class="text-light text-bold">le</text><text x="40" y="80" class="text-light text-example"> (masc. sing.)</text>
+                        <text x="10" y="110" class="text-light text-bold">la</text><text x="40" y="110" class="text-light text-example"> (fem. sing.)</text>
+                        <text x="10" y="140" class="text-light text-bold">l'</text><text x="40" y="140" class="text-light text-example"> (vogal/h mudo)</text>
+                        <text x="10" y="170" class="text-light text-bold">les</text><text x="40" y="170" class="text-light text-example"> (plural)</text>
+                        <text x="10" y="200" class="text-light text-example">Ex: le livre, la table</text>
+                    </g>
+
+                    <!-- Indefinidos -->
+                    <g transform="translate(225, 80)">
+                        <rect x="0" y="0" width="150" height="250" class="box indef-color" fill-opacity="0.1" />
+                        <rect x="0" y="0" width="150" height="30" class="indef-color" rx="8" ry="8" />
+                        <text x="75" y="20" text-anchor="middle" class="text-light text-subtitle text-bold">INDEFINIDOS</text>
+                        <text x="75" y="50" text-anchor="middle" class="text-light text-example">Genérico</text>
+                        <text x="10" y="80" class="text-light text-bold">un</text><text x="40" y="80" class="text-light text-example"> (masc. sing.)</text>
+                        <text x="10" y="110" class="text-light text-bold">une</text><text x="40" y="110" class="text-light text-example"> (fem. sing.)</text>
+                        <text x="10" y="140" class="text-light text-bold">des</text><text x="40" y="140" class="text-light text-example"> (plural)</text>
+                        <text x="10" y="170" class="text-light text-example">Ex: un ami, une idée</text>
+                    </g>
+
+                    <!-- Partitivos -->
+                    <g transform="translate(400, 80)">
+                        <rect x="0" y="0" width="150" height="250" class="box part-color" fill-opacity="0.1" />
+                        <rect x="0" y="0" width="150" height="30" class="part-color" rx="8" ry="8" />
+                        <text x="75" y="20" text-anchor="middle" class="text-light text-subtitle text-bold">PARTITIVOS</text>
+                        <text x="75" y="50" text-anchor="middle" class="text-light text-example">Não contável</text>
+                        <text x="10" y="80" class="text-light text-bold">du</text><text x="40" y="80" class="text-light text-example"> (masc. sing.)</text>
+                        <text x="10" y="110" class="text-light text-bold">de la</text><text x="40" y="110" class="text-light text-example"> (fem. sing.)</text>
+                        <text x="10" y="140" class="text-light text-bold">de l'</text><text x="40" y="140" class="text-light text-example"> (vogal/h mudo)</text>
+                        <text x="10" y="170" class="text-light text-bold">des</text><text x="40" y="170" class="text-light text-example"> (plural)</text>
+                        <text x="10" y="200" class="text-light text-example">Ex: du pain, de l'eau</text>
+                    </g>
+                </svg>
+
+                <!-- Mapa Mental SVG -->
+                <h3 class="text-xl font-semibold mb-2 text-center text-cyan-300">Mapa Mental de Artigos</h3>
+                <svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+                    <style>
+                        .node { font-family: 'Inter', sans-serif; font-size: 14px; fill: #E2E8F0; }
+                        .node-main { fill: #00CCCC; font-size: 20px; font-weight: bold; }
+                        .node-type { fill: #FF00FF; font-size: 16px; font-weight: bold; }
+                        .node-article { fill: #FFFFCC; font-weight: bold; }
+                        .node-usage { fill: #E2E8F0; font-style: italic; }
+                        .line { stroke: #E2E8F0; stroke-width: 1.5; }
+                    </style>
+                    <g transform="translate(300, 200)">
+                        <!-- Main Node -->
+                        <circle cx="0" cy="0" r="50" fill="#112240" stroke="#00CCCC" stroke-width="2" />
+                        <text x="0" y="5" text-anchor="middle" class="node node-main">ARTIGOS</text>
+                        <text x="0" y="25" text-anchor="middle" class="node node-main">EM FRANCÊS</text>
+
+                        <!-- Definidos Branch -->
+                        <line x1="-50" y1="0" x2="-150" y2="-80" class="line" />
+                        <circle cx="-150" cy="-80" r="35" fill="#112240" stroke="#FF00FF" stroke-width="2" />
+                        <text x="-150" y="-80" text-anchor="middle" dominant-baseline="middle" class="node node-type">DEFINIDOS</text>
+                        <text x="-150" y="-45" text-anchor="middle" class="node node-usage"> (Específico)</text>
+
+                        <line x1="-150" y1="-80" x2="-220" y2="-120" class="line" />
+                        <text x="-220" y="-120" text-anchor="end" class="node node-article">le, la, l', les</text>
+
+                        <!-- Indefinidos Branch -->
+                        <line x1="50" y1="0" x2="150" y2="-80" class="line" />
+                        <circle cx="150" cy="-80" r="35" fill="#112240" stroke="#FFFFCC" stroke-width="2" />
+                        <text x="150" y="-80" text-anchor="middle" dominant-baseline="middle" class="node node-type">INDEFINIDOS</text>
+                        <text x="150" y="-45" text-anchor="middle" class="node node-usage"> (Genérico)</text>
+                        
+                        <line x1="150" y1="-80" x2="220" y2="-120" class="line" />
+                        <text x="220" y="-120" text-anchor="start" class="node node-article">un, une, des</text>
+
+                        <!-- Partitivos Branch -->
+                        <line x1="50" y1="0" x2="150" y2="80" class="line" />
+                        <circle cx="150" cy="80" r="35" fill="#112240" stroke="#FF3300" stroke-width="2" />
+                        <text x="150" y="80" text-anchor="middle" dominant-baseline="middle" class="node node-type">PARTITIVOS</text>
+                        <text x="150" y="115" text-anchor="middle" class="node node-usage"> (Não Contável)</text>
+                        
+                        <line x1="150" y1="80" x2="220" y2="100" class="line" />
+                        <text x="220" y="100" text-anchor="start" class="node node-article">du</text>
+                        <text x="220" y="120" text-anchor="start" class="node node-article">de la</text>
+                        <text x="220" y="140" text-anchor="start" class="node node-article">de l'</text>
+                        <text x="220" y="160" text-anchor="start" class="node node-article">des</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- QUIZ SECTION -->
+        <section id="quiz" class="lesson-card space-y-6">
+            <h2 class="text-3xl font-bold"><span class="gradient-text-1">6. Teste seu Conhecimento! 🧐</span></h2>
+            <div id="quiz-container">
+                <p id="question-text" class="text-lg mb-4"></p>
+                <div id="options-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                <p id="feedback-text" class="mt-4 font-bold"></p>
+                <button id="next-btn" class="btn-next mt-4 hidden">Próxima Pergunta</button>
+            </div>
+            <div id="quiz-results" class="hidden">
+                 <p class="text-2xl font-bold text-center">Quiz finalizado!</p>
+                 <p id="score-text" class="text-xl text-center mt-2"></p>
+                 <button id="restart-btn" class="btn-next mx-auto block mt-4">Tentar Novamente</button>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const quizData = [
+                {
+                    question: "Qual artigo você usaria para 'carro' (voiture, feminino)?",
+                    options: ["le", "la", "l'"],
+                    answer: "la",
+                    explanation: "Correto! 'Voiture' é um substantivo feminino singular, então usamos 'la'."
+                },
+                {
+                    question: "Qual artigo partitivo para 'vinho' (vin, masculino)?",
+                    options: ["de la", "du", "des"],
+                    answer: "du",
+                    explanation: "Perfeito! 'Vin' é um substantivo masculino singular, então usamos 'du'."
+                },
+                {
+                    question: "Complete a frase: 'Je vois ___ homme.' (homem)",
+                    options: ["le", "la", "l'"],
+                    answer: "l'",
+                    explanation: "Exato! 'Homme' começa com 'h' mudo, então usamos 'l''."
+                },
+                {
+                    question: "Qual artigo para 'livros' (livres, plural)?",
+                    options: ["le", "des", "les"],
+                    answer: "les",
+                    explanation: "Isso mesmo! Para plural, usamos 'les' (definido) ou 'des' (indefinido). Neste caso, 'les' é a melhor opção para um objeto específico."
+                },
+                {
+                    question: "Qual artigo para 'água' (eau, feminino)?",
+                    options: ["de la", "de l'", "du"],
+                    answer: "de l'",
+                    explanation: "Correto! 'Eau' é feminino, mas como começa com vogal, usamos 'de l''."
+                }
+            ];
+
+            let currentQuestionIndex = 0;
+            let score = 0;
+
+            const questionText = document.getElementById('question-text');
+            const optionsContainer = document.getElementById('options-container');
+            const feedbackText = document.getElementById('feedback-text');
+            const nextBtn = document.getElementById('next-btn');
+            const restartBtn = document.getElementById('restart-btn');
+            const quizContainer = document.getElementById('quiz-container');
+            const quizResults = document.getElementById('quiz-results');
+            const scoreText = document.getElementById('score-text');
+
+            function loadQuestion() {
+                feedbackText.textContent = '';
+                nextBtn.classList.add('hidden');
+                optionsContainer.innerHTML = '';
+
+                if (currentQuestionIndex >= quizData.length) {
+                    showResults();
+                    return;
+                }
+
+                const currentQuestion = quizData[currentQuestionIndex];
+                questionText.textContent = currentQuestion.question;
+
+                currentQuestion.options.forEach(option => {
+                    const button = document.createElement('button');
+                    button.textContent = option;
+                    button.classList.add('quiz-option');
+                    button.addEventListener('click', () => selectAnswer(button, currentQuestion));
+                    optionsContainer.appendChild(button);
+                });
+            }
+
+            function selectAnswer(selectedButton, question) {
+                const isCorrect = selectedButton.textContent.trim() === question.answer.trim();
+                
+                optionsContainer.querySelectorAll('.quiz-option').forEach(btn => {
+                    btn.classList.add('disabled');
+                    btn.removeEventListener('click', selectAnswer);
+                });
+
+                if (isCorrect) {
+                    selectedButton.classList.add('correct');
+                    feedbackText.textContent = question.explanation;
+                    feedbackText.style.color = '#10B981';
+                    score++;
+                } else {
+                    selectedButton.classList.add('incorrect');
+                    feedbackText.textContent = `Tente de novo! A resposta correta era: ${question.answer}`;
+                    feedbackText.style.color = '#EF4444';
+                    optionsContainer.querySelectorAll('.quiz-option').forEach(btn => {
+                        if (btn.textContent.trim() === question.answer.trim()) {
+                            btn.classList.add('correct');
+                        }
+                    });
+                }
+                nextBtn.classList.remove('hidden');
+            }
+            
+            function showResults() {
+                quizContainer.classList.add('hidden');
+                quizResults.classList.remove('hidden');
+                scoreText.textContent = `Você acertou ${score} de ${quizData.length} perguntas!`;
+            }
+
+            nextBtn.addEventListener('click', () => {
+                currentQuestionIndex++;
+                loadQuestion();
+            });
+            
+            restartBtn.addEventListener('click', () => {
+                currentQuestionIndex = 0;
+                score = 0;
+                quizResults.classList.add('hidden');
+                quizContainer.classList.remove('hidden');
+                loadQuestion();
+            });
+
+            loadQuestion();
+        });
+    </script>
+</body>
+</html>
